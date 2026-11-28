@@ -1,0 +1,739 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "geometor",
+    "org_name": "GEOMETOR",
+    "repo": "model",
+    "repo_name": "model",
+    "title": "Symbolic Geometry Model",
+    "base_url": "https://geometor.github.io/model",
+    "github_url": "https://github.com/geometor/model",
+    "emblem": "https://geometor.github.io/model/_static/medallion.svg"
+  },
+  "cards": {
+    "about": {
+      "id": "about",
+      "docname": "about",
+      "type": "article",
+      "title": "about",
+      "url": "https://geometor.github.io/model/about.html",
+      "description": "geometor.model is the foundational symbolic geometry library of the GEOMETOR initiative, created and maintained by phi ARCHITECT.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "about"
+    },
+    "changelog": {
+      "id": "changelog",
+      "docname": "changelog",
+      "type": "article",
+      "title": "changelog",
+      "url": "https://geometor.github.io/model/changelog.html",
+      "description": "Point Deduplication (model.py, points.py): Added an $O(1)$ 3x3 spatial grid index (_point_grid), incremental ID tracking (_used_point_ids), and cached Model.points so duplicate intersection points are screened with zero_test before…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "changelog"
+    },
+    "connect": {
+      "id": "connect",
+      "docname": "connect",
+      "type": "section",
+      "title": "Connect",
+      "url": "https://geometor.github.io/model/connect.html",
+      "description": "GEOMETOR is an open-source research and publishing initiative by phi ARCHITECT exploring constructive geometry, the divine proportion, and historical mathematical treatises.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "Connect",
+      "labels": [
+        "connect"
+      ]
+    },
+    "demos/index": {
+      "id": "demos/index",
+      "docname": "demos/index",
+      "type": "article",
+      "title": "demos",
+      "url": "https://geometor.github.io/model/demos/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "demos"
+    },
+    "demos/vesica": {
+      "id": "demos/vesica",
+      "docname": "demos/vesica",
+      "type": "article",
+      "title": "vesica",
+      "url": "https://geometor.github.io/model/demos/vesica.html",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "vesica"
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "Symbolic Geometry Model",
+      "url": "https://geometor.github.io/model/",
+      "description": "Symbolic compass-and-straightedge construction engine for the GEOMETOR ecosystem.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "Symbolic Geometry Model Medallion"
+    },
+    "intro": {
+      "id": "intro",
+      "docname": "intro",
+      "type": "article",
+      "title": "Core Principles",
+      "url": "https://geometor.github.io/model/intro.html",
+      "description": "Symbolic compass-and-straightedge construction engine for the GEOMETOR ecosystem.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image": "https://geometor.github.io/model/_static/screenshot.png",
+      "image_alt": "Core Principles"
+    },
+    "log/23.324-124954/index": {
+      "id": "log/23.324-124954/index",
+      "docname": "log/23.324-124954/index",
+      "type": "log",
+      "title": "First Log - Lots of changes",
+      "url": "https://geometor.github.io/model/log/23.324-124954/",
+      "description": "This log entry marks the commencement of the Geometor.model project. After extensive changes in recent months, the project’s concepts, though not new, are entering a phase of significant development. The primary focus has been on refining…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "First Log - Lots of changes",
+      "facets": {
+        "author": "phi",
+        "date": "23.324-124954"
+      }
+    },
+    "log/26.302-183600/index": {
+      "id": "log/26.302-183600/index",
+      "docname": "log/26.302-183600/index",
+      "type": "log",
+      "title": "Unified Classical Scriptorium Documentation & Usage Guides Standardized",
+      "url": "https://geometor.github.io/model/log/26.302-183600/",
+      "description": "Standardized the geometor.model documentation site and usage guides under the unified photon-platform.publish Classical Scriptorium theme.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "Unified Classical Scriptorium Documentation & Usage Guides Standardized",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.302-183600",
+        "tags": [
+          "sympy",
+          "model",
+          "constructions",
+          "theme"
+        ],
+        "categories": [
+          "architecture",
+          "documentation"
+        ]
+      }
+    },
+    "log/index": {
+      "id": "log/index",
+      "docname": "log/index",
+      "type": "article",
+      "title": "log",
+      "url": "https://geometor.github.io/model/log/",
+      "description": "Chronological development and modeling log for geometor.model.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "log"
+    },
+    "mission/effortless": {
+      "id": "mission/effortless",
+      "docname": "mission/effortless",
+      "type": "article",
+      "title": "effortless composition",
+      "url": "https://geometor.github.io/model/mission/effortless.html",
+      "description": "constructions are easily composed through simple operations",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "effortless composition"
+    },
+    "mission/geometric_purity": {
+      "id": "mission/geometric_purity",
+      "docname": "mission/geometric_purity",
+      "type": "article",
+      "title": "geometric purity",
+      "url": "https://geometor.github.io/model/mission/geometric_purity.html",
+      "description": "adhere to classical construction rules to ensure logical consistency",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "geometric purity"
+    },
+    "mission/index": {
+      "id": "mission/index",
+      "docname": "mission/index",
+      "type": "article",
+      "title": "mission",
+      "url": "https://geometor.github.io/model/mission/",
+      "description": "provide tools for modeling classical geometric constructions",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "mission"
+    },
+    "mission/symbolic_accuracy": {
+      "id": "mission/symbolic_accuracy",
+      "docname": "mission/symbolic_accuracy",
+      "type": "article",
+      "title": "symbolic accuracy",
+      "url": "https://geometor.github.io/model/mission/symbolic_accuracy.html",
+      "description": "maintain exact symbolic relationships between elements using algebraic expressions",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "symbolic accuracy"
+    },
+    "modules/api/geometor/model/__main__/index": {
+      "id": "modules/api/geometor/model/__main__/index",
+      "docname": "modules/api/geometor/model/__main__/index",
+      "type": "article",
+      "title": "geometor.model.__main__",
+      "url": "https://geometor.github.io/model/modules/api/geometor/model/__main__/",
+      "description": "Entry point for the application.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "geometor.model.__main__"
+    },
+    "modules/api/geometor/model/algebra/index": {
+      "id": "modules/api/geometor/model/algebra/index",
+      "docname": "modules/api/geometor/model/algebra/index",
+      "type": "article",
+      "title": "geometor.model.algebra",
+      "url": "https://geometor.github.io/model/modules/api/geometor/model/algebra/",
+      "description": "Symbolic canonicalization, exact predicates, and algebraic number field helpers.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "geometor.model.algebra"
+    },
+    "modules/api/geometor/model/ancestors/index": {
+      "id": "modules/api/geometor/model/ancestors/index",
+      "docname": "modules/api/geometor/model/ancestors/index",
+      "type": "article",
+      "title": "geometor.model.ancestors",
+      "url": "https://geometor.github.io/model/modules/api/geometor/model/ancestors/",
+      "description": "Provides ancestor retrieval functions for the geometor.model.Model class.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "geometor.model.ancestors"
+    },
+    "modules/api/geometor/model/chains/index": {
+      "id": "modules/api/geometor/model/chains/index",
+      "docname": "modules/api/geometor/model/chains/index",
+      "type": "article",
+      "title": "geometor.model.chains",
+      "url": "https://geometor.github.io/model/modules/api/geometor/model/chains/",
+      "description": "Provides the Chain class for analyzing connected golden sections.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "geometor.model.chains"
+    },
+    "modules/api/geometor/model/circles/index": {
+      "id": "modules/api/geometor/model/circles/index",
+      "docname": "modules/api/geometor/model/circles/index",
+      "type": "article",
+      "title": "geometor.model.circles",
+      "url": "https://geometor.github.io/model/modules/api/geometor/model/circles/",
+      "description": "Provides circle construction and manipulation for the Model class.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "geometor.model.circles"
+    },
+    "modules/api/geometor/model/cli/index": {
+      "id": "modules/api/geometor/model/cli/index",
+      "docname": "modules/api/geometor/model/cli/index",
+      "type": "article",
+      "title": "geometor.model.cli",
+      "url": "https://geometor.github.io/model/modules/api/geometor/model/cli/",
+      "description": "Run the CLI REPL.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "geometor.model.cli"
+    },
+    "modules/api/geometor/model/colors/index": {
+      "id": "modules/api/geometor/model/colors/index",
+      "docname": "modules/api/geometor/model/colors/index",
+      "type": "article",
+      "title": "geometor.model.colors",
+      "url": "https://geometor.github.io/model/modules/api/geometor/model/colors/",
+      "description": "The geometor.model.colors module defines the default colors for geometric elements.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "geometor.model.colors"
+    },
+    "modules/api/geometor/model/delete/index": {
+      "id": "modules/api/geometor/model/delete/index",
+      "docname": "modules/api/geometor/model/delete/index",
+      "type": "article",
+      "title": "geometor.model.delete",
+      "url": "https://geometor.github.io/model/modules/api/geometor/model/delete/",
+      "description": "Provides deletion functions for the Model class.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "geometor.model.delete"
+    },
+    "modules/api/geometor/model/element/index": {
+      "id": "modules/api/geometor/model/element/index",
+      "docname": "modules/api/geometor/model/element/index",
+      "type": "article",
+      "title": "geometor.model.element",
+      "url": "https://geometor.github.io/model/modules/api/geometor/model/element/",
+      "description": "Provides core element classes and intersection logic.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "geometor.model.element"
+    },
+    "modules/api/geometor/model/helpers/index": {
+      "id": "modules/api/geometor/model/helpers/index",
+      "docname": "modules/api/geometor/model/helpers/index",
+      "type": "article",
+      "title": "geometor.model.helpers",
+      "url": "https://geometor.github.io/model/modules/api/geometor/model/helpers/",
+      "description": "Provides helper functions for geometric constructions.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "geometor.model.helpers"
+    },
+    "modules/api/geometor/model/intersections/index": {
+      "id": "modules/api/geometor/model/intersections/index",
+      "docname": "modules/api/geometor/model/intersections/index",
+      "type": "article",
+      "title": "geometor.model.intersections",
+      "url": "https://geometor.github.io/model/modules/api/geometor/model/intersections/",
+      "description": "Closed-form 2D symbolic intersections, Euclidean selectors, and scoped sub-constructions.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "geometor.model.intersections"
+    },
+    "modules/api/geometor/model/invariants/index": {
+      "id": "modules/api/geometor/model/invariants/index",
+      "docname": "modules/api/geometor/model/invariants/index",
+      "type": "article",
+      "title": "geometor.model.invariants",
+      "url": "https://geometor.github.io/model/modules/api/geometor/model/invariants/",
+      "description": "Rational trigonometry invariants, projective cross-ratios, and first-class Angle elements.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "geometor.model.invariants"
+    },
+    "modules/api/geometor/model/lines/index": {
+      "id": "modules/api/geometor/model/lines/index",
+      "docname": "modules/api/geometor/model/lines/index",
+      "type": "article",
+      "title": "geometor.model.lines",
+      "url": "https://geometor.github.io/model/modules/api/geometor/model/lines/",
+      "description": "Provides line construction and manipulation for the Model class.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "geometor.model.lines"
+    },
+    "modules/api/geometor/model/model/index": {
+      "id": "modules/api/geometor/model/model/index",
+      "docname": "modules/api/geometor/model/model/index",
+      "type": "article",
+      "title": "geometor.model.model",
+      "url": "https://geometor.github.io/model/modules/api/geometor/model/model/",
+      "description": "Provides the central geometor.model.model.Model class.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "geometor.model.model"
+    },
+    "modules/api/geometor/model/points/index": {
+      "id": "modules/api/geometor/model/points/index",
+      "docname": "modules/api/geometor/model/points/index",
+      "type": "article",
+      "title": "geometor.model.points",
+      "url": "https://geometor.github.io/model/modules/api/geometor/model/points/",
+      "description": "Provides point construction and manipulation for the Model class.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "geometor.model.points"
+    },
+    "modules/api/geometor/model/polygons/index": {
+      "id": "modules/api/geometor/model/polygons/index",
+      "docname": "modules/api/geometor/model/polygons/index",
+      "type": "article",
+      "title": "geometor.model.polygons",
+      "url": "https://geometor.github.io/model/modules/api/geometor/model/polygons/",
+      "description": "Provides polygon construction and manipulation for the Model class.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "geometor.model.polygons"
+    },
+    "modules/api/geometor/model/polynomials/index": {
+      "id": "modules/api/geometor/model/polynomials/index",
+      "docname": "modules/api/geometor/model/polynomials/index",
+      "type": "article",
+      "title": "geometor.model.polynomials",
+      "url": "https://geometor.github.io/model/modules/api/geometor/model/polynomials/",
+      "description": "Provides polynomial element for the Model class.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "geometor.model.polynomials"
+    },
+    "modules/api/geometor/model/proof/index": {
+      "id": "modules/api/geometor/model/proof/index",
+      "docname": "modules/api/geometor/model/proof/index",
+      "type": "article",
+      "title": "geometor.model.proof",
+      "url": "https://geometor.github.io/model/modules/api/geometor/model/proof/",
+      "description": "Deductive proof ledger, exact algebraic assertion verifier, and construction timeline.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "geometor.model.proof"
+    },
+    "modules/api/geometor/model/reports/index": {
+      "id": "modules/api/geometor/model/reports/index",
+      "docname": "modules/api/geometor/model/reports/index",
+      "type": "article",
+      "title": "geometor.model.reports",
+      "url": "https://geometor.github.io/model/modules/api/geometor/model/reports/",
+      "description": "Provides reporting functions for the Model class.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "geometor.model.reports"
+    },
+    "modules/api/geometor/model/sections/index": {
+      "id": "modules/api/geometor/model/sections/index",
+      "docname": "modules/api/geometor/model/sections/index",
+      "type": "article",
+      "title": "geometor.model.sections",
+      "url": "https://geometor.github.io/model/modules/api/geometor/model/sections/",
+      "description": "Provides section construction and manipulation for the Model class.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "geometor.model.sections"
+    },
+    "modules/api/geometor/model/segments/index": {
+      "id": "modules/api/geometor/model/segments/index",
+      "docname": "modules/api/geometor/model/segments/index",
+      "type": "article",
+      "title": "geometor.model.segments",
+      "url": "https://geometor.github.io/model/modules/api/geometor/model/segments/",
+      "description": "Provides segment construction and manipulation for the Model class.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "geometor.model.segments"
+    },
+    "modules/api/geometor/model/serialize/index": {
+      "id": "modules/api/geometor/model/serialize/index",
+      "docname": "modules/api/geometor/model/serialize/index",
+      "type": "article",
+      "title": "geometor.model.serialize",
+      "url": "https://geometor.github.io/model/modules/api/geometor/model/serialize/",
+      "description": "Provides JSON serialization (schema v2) and v1/v2 deserialization for Model.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "geometor.model.serialize"
+    },
+    "modules/api/geometor/model/utils/index": {
+      "id": "modules/api/geometor/model/utils/index",
+      "docname": "modules/api/geometor/model/utils/index",
+      "type": "article",
+      "title": "geometor.model.utils",
+      "url": "https://geometor.github.io/model/modules/api/geometor/model/utils/",
+      "description": "Provides utility functions for the Model class.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "geometor.model.utils"
+    },
+    "modules/api/geometor/model/wedges/index": {
+      "id": "modules/api/geometor/model/wedges/index",
+      "docname": "modules/api/geometor/model/wedges/index",
+      "type": "article",
+      "title": "geometor.model.wedges",
+      "url": "https://geometor.github.io/model/modules/api/geometor/model/wedges/",
+      "description": "Provides wedge construction and manipulation for the Model class.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "geometor.model.wedges"
+    },
+    "modules/api/index": {
+      "id": "modules/api/index",
+      "docname": "modules/api/index",
+      "type": "article",
+      "title": "API Reference",
+      "url": "https://geometor.github.io/model/modules/api/",
+      "description": "This page contains auto-generated API reference documentation 1.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "API Reference"
+    },
+    "modules/index": {
+      "id": "modules/index",
+      "docname": "modules/index",
+      "type": "article",
+      "title": "modules",
+      "url": "https://geometor.github.io/model/modules/",
+      "description": "Provides the core symbolic data structures, Euclidean construction kernel, and rational-trigonometry proof verifier for 2D constructive geometry in GEOMETOR.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "modules"
+    },
+    "refs/index": {
+      "id": "refs/index",
+      "docname": "refs/index",
+      "type": "article",
+      "title": "references",
+      "url": "https://geometor.github.io/model/refs/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "references"
+    },
+    "refs/sympy": {
+      "id": "refs/sympy",
+      "docname": "refs/sympy",
+      "type": "article",
+      "title": "sympy",
+      "url": "https://geometor.github.io/model/refs/sympy.html",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "sympy"
+    },
+    "refs/textualize": {
+      "id": "refs/textualize",
+      "docname": "refs/textualize",
+      "type": "article",
+      "title": "textualize",
+      "url": "https://geometor.github.io/model/refs/textualize.html",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "textualize"
+    },
+    "todos/cli_actions": {
+      "id": "todos/cli_actions",
+      "docname": "todos/cli_actions",
+      "type": "article",
+      "title": "CLI Actions",
+      "url": "https://geometor.github.io/model/todos/cli_actions.html",
+      "description": "cli actions @save @load @report @show (single elements)",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "CLI Actions"
+    },
+    "todos/divine_analysis_hooks": {
+      "id": "todos/divine_analysis_hooks",
+      "docname": "todos/divine_analysis_hooks",
+      "type": "article",
+      "title": "Divine Analysis Hooks",
+      "url": "https://geometor.github.io/model/todos/divine_analysis_hooks.html",
+      "description": "provide divine analysis hooks for model cli",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "Divine Analysis Hooks"
+    },
+    "todos/explain_ancestors": {
+      "id": "todos/explain_ancestors",
+      "docname": "todos/explain_ancestors",
+      "type": "article",
+      "title": "Explain Ancestors",
+      "url": "https://geometor.github.io/model/todos/explain_ancestors.html",
+      "description": "explain ancestors in usage",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "Explain Ancestors"
+    },
+    "todos/extract_sequence_chain": {
+      "id": "todos/extract_sequence_chain",
+      "docname": "todos/extract_sequence_chain",
+      "type": "article",
+      "title": "Extract Sequence Chain",
+      "url": "https://geometor.github.io/model/todos/extract_sequence_chain.html",
+      "description": "extract sequence chain from model",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "Extract Sequence Chain"
+    },
+    "todos/index": {
+      "id": "todos/index",
+      "docname": "todos/index",
+      "type": "article",
+      "title": "todos",
+      "url": "https://geometor.github.io/model/todos/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "todos"
+    },
+    "todos/python_3_14_multiprocessing": {
+      "id": "todos/python_3_14_multiprocessing",
+      "docname": "todos/python_3_14_multiprocessing",
+      "type": "article",
+      "title": "Python 3.14 Multiprocessing",
+      "url": "https://geometor.github.io/model/todos/python_3_14_multiprocessing.html",
+      "description": "python 3.14 multiprocessings",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "Python 3.14 Multiprocessing"
+    },
+    "todos/show_the_work": {
+      "id": "todos/show_the_work",
+      "docname": "todos/show_the_work",
+      "type": "article",
+      "title": "Show The Work",
+      "url": "https://geometor.github.io/model/todos/show_the_work.html",
+      "description": "show the work - generate report that shows calculations for intersections",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "Show The Work"
+    },
+    "usage/cli": {
+      "id": "usage/cli",
+      "docname": "usage/cli",
+      "type": "article",
+      "title": "CLI Usage",
+      "url": "https://geometor.github.io/model/usage/cli.html",
+      "description": "The Geometor Model CLI provides an interactive environment (REPL) for constructing and analyzing geometric models using a concise, text-based syntax. It is designed for rapid experimentation and scripting.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "CLI Usage"
+    },
+    "usage/getting_started": {
+      "id": "usage/getting_started",
+      "docname": "usage/getting_started",
+      "type": "article",
+      "title": "getting started",
+      "url": "https://geometor.github.io/model/usage/getting_started.html",
+      "description": "To start using geometor.model, you need to create a Model instance. This object will hold all your geometric elements and manage their relationships.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "getting started"
+    },
+    "usage/index": {
+      "id": "usage/index",
+      "docname": "usage/index",
+      "type": "article",
+      "title": "usage",
+      "url": "https://geometor.github.io/model/usage/",
+      "description": "geometor.model provides the symbolic compass-and-straightedge construction engine and golden-section analyzer for the GEOMETOR ecosystem.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "usage"
+    },
+    "usage/installation": {
+      "id": "usage/installation",
+      "docname": "usage/installation",
+      "type": "article",
+      "title": "installation",
+      "url": "https://geometor.github.io/model/usage/installation.html",
+      "description": "You can install geometor.model using pip:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "installation"
+    },
+    "usage/model/elements/chains": {
+      "id": "usage/model/elements/chains",
+      "docname": "usage/model/elements/chains",
+      "type": "article",
+      "title": "chains",
+      "url": "https://geometor.github.io/model/usage/model/elements/chains.html",
+      "description": "Chains are sequences of connected segments or related geometry.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "chains"
+    },
+    "usage/model/elements/circles": {
+      "id": "usage/model/elements/circles",
+      "docname": "usage/model/elements/circles",
+      "type": "article",
+      "title": "circles",
+      "url": "https://geometor.github.io/model/usage/model/elements/circles.html",
+      "description": "Circles are defined by a center point and a radius point (or a set radius).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "circles"
+    },
+    "usage/model/elements/lines": {
+      "id": "usage/model/elements/lines",
+      "docname": "usage/model/elements/lines",
+      "type": "article",
+      "title": "lines",
+      "url": "https://geometor.github.io/model/usage/model/elements/lines.html",
+      "description": "Lines are constructed by connecting two points. They extend infinitely in both directions.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "lines"
+    },
+    "usage/model/elements/points": {
+      "id": "usage/model/elements/points",
+      "docname": "usage/model/elements/points",
+      "type": "article",
+      "title": "points",
+      "url": "https://geometor.github.io/model/usage/model/elements/points.html",
+      "description": "Points are the fundamental building blocks of any construction. In geometor.model, points are symbolic entities with exact coordinates.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "points"
+    },
+    "usage/model/elements/polygons": {
+      "id": "usage/model/elements/polygons",
+      "docname": "usage/model/elements/polygons",
+      "type": "article",
+      "title": "polygons",
+      "url": "https://geometor.github.io/model/usage/model/elements/polygons.html",
+      "description": "Polygons are closed shapes formed by a sequence of points.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "polygons"
+    },
+    "usage/model/elements/polynomials": {
+      "id": "usage/model/elements/polynomials",
+      "docname": "usage/model/elements/polynomials",
+      "type": "article",
+      "title": "polynomials",
+      "url": "https://geometor.github.io/model/usage/model/elements/polynomials.html",
+      "description": "Polynomials represent algebraic curves other than lines and circles.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "polynomials"
+    },
+    "usage/model/elements/sections": {
+      "id": "usage/model/elements/sections",
+      "docname": "usage/model/elements/sections",
+      "type": "article",
+      "title": "sections",
+      "url": "https://geometor.github.io/model/usage/model/elements/sections.html",
+      "description": "Sections refer to the division of segments, specifically analyzing Golden Sections.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "sections"
+    },
+    "usage/model/elements/segments": {
+      "id": "usage/model/elements/segments",
+      "docname": "usage/model/elements/segments",
+      "type": "article",
+      "title": "segments",
+      "url": "https://geometor.github.io/model/usage/model/elements/segments.html",
+      "description": "Segments are finite portions of a line defined by two endpoints.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "segments"
+    },
+    "usage/model/elements/wedges": {
+      "id": "usage/model/elements/wedges",
+      "docname": "usage/model/elements/wedges",
+      "type": "article",
+      "title": "wedges",
+      "url": "https://geometor.github.io/model/usage/model/elements/wedges.html",
+      "description": "Wedges represent angles formed by identifying three points.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "wedges"
+    },
+    "usage/model/index": {
+      "id": "usage/model/index",
+      "docname": "usage/model/index",
+      "type": "article",
+      "title": "model elements",
+      "url": "https://geometor.github.io/model/usage/model/",
+      "description": "The following sections detail the core elements you can work with in a Model.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/model/_static/medallion.svg",
+      "image_alt": "model elements"
+    }
+  },
+  "labels": {
+    "connect": "connect"
+  }
+}
