@@ -5,7 +5,6 @@ This module contains various utility functions that streamline common geometric 
 
 import sympy as sp
 import sympy.geometry as spg
-
 from geometor.model.element import exact_intersect
 from geometor.model.model import Model
 

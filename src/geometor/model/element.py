@@ -13,10 +13,9 @@ from typing import TYPE_CHECKING, Any
 
 import sympy as sp
 import sympy.geometry as spg
-from sympy.geometry.entity import GeometryEntity
-
 from geometor.model.algebra import clean_expr, fast_line_coeffs, zero_test
 from geometor.model.intersections import intersect_2d
+from sympy.geometry.entity import GeometryEntity
 
 if TYPE_CHECKING:
     from geometor.model.model import Model

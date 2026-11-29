@@ -22,10 +22,9 @@ from typing import TYPE_CHECKING, Any
 
 import sympy as sp
 import sympy.geometry as spg
-from sympy.geometry.entity import GeometryEntity
-
 from geometor.model.algebra import exact_sign, fast_line_coeffs, zero_test
 from geometor.model.invariants import Angle, orientation
+from sympy.geometry.entity import GeometryEntity
 
 if TYPE_CHECKING:
     from geometor.model.element import Struct

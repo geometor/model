@@ -5,7 +5,6 @@ This module defines the `Chain` class, which facilitates the study of sequences 
 
 import sympy as sp
 import sympy.geometry as spg
-
 from geometor.model.sections import Section
 from geometor.model.utils import clean_expr
 

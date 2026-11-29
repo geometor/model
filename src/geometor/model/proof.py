@@ -22,7 +22,6 @@ from typing import Any
 
 import sympy as sp
 import sympy.geometry as spg
-
 from geometor.model.algebra import exact_sign, zero_test
 from geometor.model.invariants import (
     Angle,

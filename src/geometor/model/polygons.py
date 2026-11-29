@@ -7,11 +7,10 @@ from __future__ import annotations
 
 import sympy as sp
 import sympy.geometry as spg
-from rich.table import Table
-
 from geometor.model.colors import get_color
 from geometor.model.element import Element
 from geometor.model.utils import clean_expr
+from rich.table import Table
 
 __all__ = ["PolygonsMixin"]
 

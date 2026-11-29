@@ -9,18 +9,16 @@ from typing import TYPE_CHECKING
 
 import sympy as sp
 import sympy.geometry as spg
-from rich.table import Table
-
 from geometor.model.colors import COLORS
 from geometor.model.element import (
     Element,
 )
 from geometor.model.utils import clean_expr
+from rich.table import Table
 
 if TYPE_CHECKING:
-    from sympy.printing.printer import Printer
-
     from geometor.model.model import Model
+    from sympy.printing.printer import Printer
 
 
 phi = sp.Rational(1, 2) + (sp.sqrt(5) / 2)

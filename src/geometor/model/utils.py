@@ -11,10 +11,9 @@ from timeit import default_timer as timer
 
 import sympy as sp
 import sympy.geometry as spg
-from rich import print
-
 from geometor.model.algebra import clean_expr
 from geometor.model.invariants import line_spread
+from rich import print
 
 _logger = logging.getLogger(__name__)
 

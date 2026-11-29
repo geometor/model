@@ -10,8 +10,6 @@ from collections.abc import Sequence
 
 import sympy as sp
 import sympy.geometry as spg
-from rich.table import Table
-
 from geometor.model.colors import get_color
 from geometor.model.element import (
     CircleElement,
@@ -19,6 +17,7 @@ from geometor.model.element import (
     check_existence,
     find_all_intersections,
 )
+from rich.table import Table
 
 __all__ = ["CirclesMixin"]
 

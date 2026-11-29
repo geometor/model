@@ -15,6 +15,7 @@ from __future__ import annotations
 import pytest
 import sympy as sp
 import sympy.geometry as spg
+from geometor.model.utils import spread as legacy_utils_spread
 
 from geometor.model import (
     Angle,
@@ -30,7 +31,6 @@ from geometor.model import (
     vertex_spread,
     zero_test,
 )
-from geometor.model.utils import spread as legacy_utils_spread
 
 
 def test_rational_trigonometry_invariants_and_harmonic_range() -> None:

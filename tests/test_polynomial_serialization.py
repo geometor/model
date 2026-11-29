@@ -1,9 +1,9 @@
 import os
 
 import pytest
+from geometor.model.polynomials import Polynomial
 
 from geometor.model import Model, load_model
-from geometor.model.polynomials import Polynomial
 
 
 @pytest.fixture

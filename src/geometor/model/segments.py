@@ -8,10 +8,9 @@ from __future__ import annotations
 
 import sympy as sp
 import sympy.geometry as spg
-from rich.table import Table
-
 from geometor.model.colors import COLORS
 from geometor.model.element import Element
+from rich.table import Table
 
 __all__ = ["SegmentsMixin"]
 

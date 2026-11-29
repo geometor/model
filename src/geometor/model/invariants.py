@@ -11,10 +11,9 @@ from typing import TYPE_CHECKING
 
 import sympy as sp
 import sympy.geometry as spg
-from rich.table import Table
-
 from geometor.model.algebra import clean_expr, exact_sign, zero_test
 from geometor.model.colors import COLORS
+from rich.table import Table
 
 if TYPE_CHECKING:
     from sympy.printing.printer import Printer

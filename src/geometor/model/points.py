@@ -12,11 +12,10 @@ from collections.abc import Iterator
 
 import sympy as sp
 import sympy.geometry as spg
-from rich.table import Table
-
 from geometor.model.algebra import clean_expr, zero_test
 from geometor.model.colors import get_color
 from geometor.model.element import Element
+from rich.table import Table
 
 __all__ = ["PointsMixin"]
 

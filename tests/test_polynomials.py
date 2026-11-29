@@ -1,7 +1,7 @@
 import pytest
+from geometor.model.polynomials import Polynomial
 
 from geometor.model import Model
-from geometor.model.polynomials import Polynomial
 
 
 def test_polynomial_creation():
