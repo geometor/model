@@ -9,3 +9,4 @@ __pycache__
 docs/
 docsrc/modules/api/
 .venv/
+docsrc/_static/social/*.png.sha
