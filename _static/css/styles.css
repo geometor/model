@@ -2243,6 +2243,12 @@ article.book-reading-pane > footer {
   margin: 0;
 }
 
+article.book-layout .book-content,
+article.book-reading-pane .book-content {
+  container-type: inline-size;
+  container-name: book-content;
+}
+
 article.book-layout .book-content > :not(.collection):not(.directory-section):not(section):not(.kepler-cad-studio):not(.home-book-hero):not(.home-feature-grid):not(.home-columns):not(.book-outline-page),
 article.book-layout .book-content section:not(.collection):not(.directory-section):not(.book-outline-page) > :not(.collection):not(.directory-section):not(section):not(.kepler-cad-studio):not(.home-book-hero):not(.home-feature-grid):not(.home-columns):not(.book-outline-page),
 article.book-reading-pane .book-content > :not(.collection):not(.directory-section):not(section):not(.kepler-cad-studio):not(.home-book-hero):not(.home-feature-grid):not(.home-columns):not(.book-outline-page),
@@ -3858,11 +3864,13 @@ article.book-layout nav a::before, article.book-layout nav a::after,
 .book-reading-pane .book-content ol[id]:target,
 .book-reading-pane .book-content li[id]:target,
 .book-reading-pane .book-content p[id]:target,
+.book-reading-pane .book-content p:has(> span[id]:target),
 .book-reading-pane .book-content aside.footnote:target,
 .folio-book-page section:target,
 .folio-book-page ol[id]:target,
 .folio-book-page li[id]:target,
 .folio-book-page p[id]:target,
+.folio-book-page p:has(> span[id]:target),
 .folio-book-page aside.footnote:target {
   background-color: transparent;
   border-radius: 4px;
@@ -4259,6 +4267,20 @@ footer.book-footer .meta a:hover {
   letter-spacing: 0.02em;
 }
 
+.justification.justification-inline {
+  float: none !important;
+  display: inline;
+  font-size: inherit;
+  letter-spacing: normal;
+}
+
+.geom-step > .justification {
+  float: right !important;
+  position: static !important;
+  left: auto !important;
+  width: auto !important;
+}
+
 a.justification,
 a.justification-link {
   color: var(--book-link, #de836e) !important;
@@ -4349,6 +4371,421 @@ a.justification-link:hover {
     max-width: var(--book-max-width);
     margin: 0.25rem auto 0.1rem auto;
     text-align: right;
+  }
+}
+
+/* -------------------------------------------------------------------------
+   5b. Unified Right Margin Rail (Canonical Loci, Justifications & Marginalia)
+   ------------------------------------------------------------------------- */
+/* Narrow / Mobile Base Fallback (< 52rem inside .book-content) */
+.book-reading-pane .book-content p.has-margin-locus {
+  text-indent: 0 !important;
+}
+
+.book-reading-pane .book-content .margin-locus {
+  display: inline-block;
+  font-family: var(--book-font-mono);
+  font-size: 0.74rem;
+  font-weight: 500;
+  font-style: normal;
+  line-height: 1.35;
+  letter-spacing: 0.02em;
+  font-variant-numeric: tabular-nums;
+  color: var(--book-text-muted) !important;
+  background-color: var(--book-surface);
+  border: 1px solid var(--book-border);
+  border-radius: 3px;
+  padding: 0.02rem 0.36rem;
+  margin: 0 0.45rem 0 0;
+  text-indent: 0 !important;
+  text-decoration: none !important;
+  vertical-align: 0.06em;
+  transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.book-reading-pane .book-content .margin-locus.is-inline-locus {
+  margin: 0 0.25rem;
+}
+
+.book-reading-pane .book-content .margin-locus:hover {
+  color: var(--geom-accent, #e8b85a) !important;
+  border-color: var(--geom-accent-border, rgba(232, 184, 90, 0.55));
+  background-color: var(--geom-accent-bg, rgba(232, 184, 90, 0.12));
+  text-decoration: none !important;
+}
+
+.book-reading-pane .book-content .margin-note-wrap {
+  display: inline;
+}
+
+.book-reading-pane .book-content .margin-toggle {
+  appearance: none;
+  -webkit-appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.05em;
+  padding: 0 0.22em;
+  margin: 0 0.08em;
+  border: 1px solid var(--book-border);
+  border-radius: 3px;
+  background: var(--book-surface);
+  color: var(--geom-accent, #e8b85a);
+  font-family: var(--book-font-serif);
+  font-size: 0.74em;
+  font-weight: 600;
+  line-height: 1.1;
+  vertical-align: super;
+  cursor: pointer;
+  transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease, opacity 0.15s ease;
+}
+
+.book-reading-pane .book-content .margin-toggle:hover, .margin-note-wrap.is-open .book-reading-pane .book-content .margin-toggle, .margin-note-wrap.is-hover .book-reading-pane .book-content .margin-toggle {
+  color: var(--book-link-hover, #f5a492);
+  border-color: var(--geom-accent, #e8b85a);
+  background: var(--geom-accent-bg, rgba(232, 184, 90, 0.14));
+}
+
+.book-reading-pane .book-content .margin-note-wrap > .margin-note {
+  display: none;
+  text-indent: 0 !important;
+  text-align: left !important;
+  font-family: var(--book-font-serif);
+  font-size: 0.9rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--book-text-muted);
+  background-color: var(--book-surface);
+  border-left: 2px solid var(--geom-accent-border, rgba(232, 184, 90, 0.55));
+  border-radius: 0 4px 4px 0;
+  padding: 0.35rem 0.7rem;
+  margin: 0.45rem 0 0.55rem 0.5rem;
+}
+
+.book-reading-pane .book-content .margin-note-wrap.is-open > .margin-note {
+  display: block;
+}
+
+.book-reading-pane .book-content .margin-block-anchor {
+  margin: 0.65rem auto;
+}
+
+.book-reading-pane .book-content .margin-block-anchor > .margin-note-block {
+  display: block;
+  text-indent: 0 !important;
+  text-align: left !important;
+  font-family: var(--book-font-serif);
+  font-size: 0.9rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--book-text-muted);
+  background-color: var(--book-surface);
+  border-left: 2px solid var(--book-border-dark);
+  border-radius: 0 4px 4px 0;
+  padding: 0.4rem 0.75rem;
+}
+
+.book-reading-pane .book-content .margin-block-anchor > .margin-note-block p {
+  text-indent: 0 !important;
+  text-align: left !important;
+  font-size: inherit;
+  line-height: inherit;
+  margin: 0 0 0.35em 0 !important;
+}
+
+.book-reading-pane .book-content .margin-block-anchor > .margin-note-block p:last-child {
+  margin-bottom: 0 !important;
+}
+
+.book-reading-pane .book-content .margin-note-label {
+  display: inline-block;
+  font-family: var(--book-font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--book-text);
+  margin-right: 0.35rem;
+}
+
+/* Active Right Margin Rail (Medium Laptop 52rem..77.99rem & Wide/QHD 78rem+) */
+@container book-content (min-width: 52rem) {
+  .book-reading-pane .book-content.has-margin-rail > section,
+.book-reading-pane .book-content > section {
+    --margin-rail-width: clamp(8.5rem, 18cqi, 12rem);
+    --margin-rail-gap: 1.35rem;
+  }
+  .book-reading-pane .book-content.has-margin-notes > section {
+    --margin-rail-width: clamp(11.5rem, 23cqi, 15rem);
+    --margin-rail-gap: 1.35rem;
+  }
+  .book-reading-pane .book-content {
+    /* Canonical paragraph/passage loci floated out into right margin */
+    /* Deductive justifications (Heath's Euclid, assertions, sub-clauses) floated out into right margin */
+    /* Inline marginalia anchor on desktop:
+       - Unmarked marginalia take zero horizontal space (clean printed prose) while preserving
+         an exact in-flow vertical anchor for margin_notes.js line alignment.
+       - Explicit historical callout marks (*, †, ‡) stay visible as crisp superscripts. */
+    /* Inline :margin: & block .. margin:: sidenotes floated out into right margin */
+    /* Zero-height anchor so block `.. margin::` never inserts gaps between body paragraphs */
+    /* Safety fence: keep justifications & loci local inside tables, footnotes, step players, collapses */
+  }
+  .book-reading-pane .book-content p.has-margin-locus {
+    text-indent: 2em !important;
+  }
+  .book-reading-pane .book-content:not(.folio-book-page) p.has-margin-locus {
+    text-indent: 0 !important;
+  }
+  .book-reading-pane .book-content p,
+.book-reading-pane .book-content .assertion,
+.book-reading-pane .book-content .sub-clause,
+.book-reading-pane .book-content .enunciation,
+.book-reading-pane .book-content blockquote,
+.book-reading-pane .book-content .porism,
+.book-reading-pane .book-content .lemma,
+.book-reading-pane .book-content .scholium,
+.book-reading-pane .book-content li,
+.book-reading-pane .book-content .margin-block-anchor {
+    position: relative;
+  }
+  .book-reading-pane .book-content blockquote p {
+    position: static;
+  }
+  .book-reading-pane .book-content .margin-locus {
+    position: absolute;
+    left: calc(100% + var(--margin-rail-gap, 1.5rem));
+    width: max-content;
+    max-width: var(--margin-rail-width, 12rem);
+    box-sizing: border-box;
+    display: inline-block;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    padding: 0.08rem 0;
+    margin: 0;
+    font-family: var(--book-font-mono);
+    font-size: 0.78rem;
+    font-weight: 500;
+    font-style: normal;
+    line-height: 1.42;
+    letter-spacing: 0.02em;
+    text-align: left !important;
+    text-indent: 0 !important;
+    color: var(--book-text-muted) !important;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    transition: color 0.15s ease, transform 0.12s ease;
+  }
+  .book-reading-pane .book-content .margin-locus:not(.is-inline-locus) {
+    top: 0.22rem;
+  }
+  .book-reading-pane .book-content .margin-locus.is-inline-locus {
+    margin-top: 0.14rem;
+  }
+  .book-reading-pane .book-content .margin-locus:hover {
+    color: var(--geom-accent, #e8b85a) !important;
+    background: transparent;
+  }
+  .book-reading-pane .book-content p:hover > .margin-locus,
+.book-reading-pane .book-content p:target > .margin-locus,
+.book-reading-pane .book-content p:has(> span[id]:target) > .margin-locus {
+    color: var(--book-text) !important;
+  }
+  .book-reading-pane .book-content .justification.margin-just {
+    position: absolute;
+    float: none !important;
+    left: calc(100% + var(--margin-rail-gap, 1.5rem));
+    width: max-content;
+    max-width: var(--margin-rail-width, 12rem);
+    box-sizing: border-box;
+    text-indent: 0 !important;
+    text-align: left !important;
+    font-family: var(--book-font-serif);
+    font-size: 0.88rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.45;
+    letter-spacing: 0.015em;
+    white-space: normal;
+    transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease, transform 0.12s ease;
+  }
+  .book-reading-pane .book-content .assertion > .justification.margin-just,
+.book-reading-pane .book-content .sub-clause > .justification.margin-just {
+    top: 0.08rem;
+  }
+  .book-reading-pane .book-content .margin-toggle {
+    display: inline-block;
+    min-width: 0;
+    width: 0;
+    height: 1em;
+    padding: 0;
+    margin: 0;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+    overflow: hidden;
+    opacity: 0;
+    pointer-events: none;
+    vertical-align: baseline;
+  }
+  .book-reading-pane .book-content .margin-toggle.is-custom-mark {
+    display: inline;
+    width: auto;
+    height: auto;
+    padding: 0 0.08em;
+    overflow: visible;
+    pointer-events: auto;
+    color: var(--book-link);
+    font-size: 0.82em;
+    font-weight: 600;
+    line-height: 0;
+    vertical-align: super;
+    opacity: 0.94;
+  }
+  .book-reading-pane .book-content .margin-toggle.is-custom-mark:hover, .margin-note-wrap.is-hover .book-reading-pane .book-content .margin-toggle.is-custom-mark {
+    color: var(--geom-accent, #e8b85a);
+    background: transparent;
+    opacity: 1;
+  }
+  .book-reading-pane .book-content .margin-note-wrap > .margin-note,
+.book-reading-pane .book-content .margin-block-anchor > .margin-note-block {
+    position: absolute;
+    left: calc(100% + var(--margin-rail-gap, 1.5rem));
+    width: var(--margin-rail-width, 14rem);
+    box-sizing: border-box;
+    display: inline-block;
+    margin: 0;
+    padding: 0.04rem 0 0.04rem 0.65rem;
+    background: transparent;
+    border: none;
+    border-left: 1.5px solid var(--book-border-dark);
+    border-radius: 0;
+    text-indent: 0 !important;
+    text-align: left !important;
+    font-family: var(--book-font-serif);
+    font-size: 0.88rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.46;
+    color: var(--book-text-muted);
+    hyphens: auto;
+    -webkit-hyphens: auto;
+    transition: color 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
+  }
+  .book-reading-pane .book-content .margin-note-wrap > .margin-note em,
+.book-reading-pane .book-content .margin-block-anchor > .margin-note-block em {
+    font-style: italic;
+  }
+  .book-reading-pane .book-content .margin-note-wrap > .margin-note:hover,
+.book-reading-pane .book-content .margin-block-anchor > .margin-note-block:hover {
+    color: var(--book-text);
+    border-left-color: var(--geom-accent, #e8b85a);
+  }
+  .book-reading-pane .book-content .margin-block-anchor > .margin-note-block {
+    display: block;
+  }
+  .book-reading-pane .book-content .margin-note-wrap.is-hover > .margin-note {
+    color: var(--book-text);
+    border-left-color: var(--geom-accent, #e8b85a);
+  }
+  .book-reading-pane .book-content .margin-note-label {
+    display: block;
+    margin-right: 0;
+    margin-bottom: 0.12rem;
+  }
+  .book-reading-pane .book-content .margin-block-anchor {
+    height: 0;
+    margin: 0 auto !important;
+    padding: 0 !important;
+    overflow: visible;
+  }
+  .book-reading-pane .book-content .margin-block-anchor > .margin-note-block {
+    top: 0.15rem;
+  }
+  .book-reading-pane .book-content table .justification.margin-just,
+.book-reading-pane .book-content aside.footnote .justification.margin-just,
+.book-reading-pane .book-content .footnote-list .justification.margin-just,
+.book-reading-pane .book-content .geom-steps-viewport .justification.margin-just,
+.book-reading-pane .book-content details.book-collapse .justification.margin-just {
+    position: static !important;
+    float: none !important;
+    left: auto !important;
+    top: auto !important;
+    width: auto !important;
+    max-width: none !important;
+    display: inline !important;
+    font-size: 0.92em;
+    transform: none !important;
+  }
+  .book-reading-pane .book-content table .margin-locus,
+.book-reading-pane .book-content aside.footnote .margin-locus,
+.book-reading-pane .book-content .footnote-list .margin-locus,
+.book-reading-pane .book-content .geom-steps-viewport .margin-locus,
+.book-reading-pane .book-content details.book-collapse .margin-locus {
+    position: static !important;
+    left: auto !important;
+    top: auto !important;
+    width: auto !important;
+    max-width: none !important;
+    display: inline !important;
+    transform: none !important;
+  }
+  .book-reading-pane .book-content table .margin-note-wrap > .margin-note,
+.book-reading-pane .book-content aside.footnote .margin-note-wrap > .margin-note,
+.book-reading-pane .book-content .footnote-list .margin-note-wrap > .margin-note,
+.book-reading-pane .book-content .geom-steps-viewport .margin-note-wrap > .margin-note,
+.book-reading-pane .book-content details.book-collapse .margin-note-wrap > .margin-note {
+    position: static !important;
+    left: auto !important;
+    width: auto !important;
+    display: none;
+    transform: none !important;
+  }
+  .book-reading-pane .book-content table .margin-note-wrap.is-open > .margin-note,
+.book-reading-pane .book-content aside.footnote .margin-note-wrap.is-open > .margin-note,
+.book-reading-pane .book-content .footnote-list .margin-note-wrap.is-open > .margin-note,
+.book-reading-pane .book-content .geom-steps-viewport .margin-note-wrap.is-open > .margin-note,
+.book-reading-pane .book-content details.book-collapse .margin-note-wrap.is-open > .margin-note {
+    display: block;
+    margin: 0.35rem 0 0.45rem 0.5rem;
+  }
+}
+
+/* Medium Desktop (1440px–1760px viewports -> 52rem..77.99rem inside .book-content):
+   Shift reading spread left just enough to reserve clean space for the right margin rail. */
+@container book-content (min-width: 52rem) and (max-width: 77.99rem) {
+  .book-reading-pane .book-content.has-margin-rail > section {
+    box-sizing: border-box;
+    padding-right: calc(var(--margin-rail-width) + var(--margin-rail-gap));
+  }
+  .book-reading-pane .book-content.has-margin-rail > section .collection,
+.book-reading-pane .book-content.has-margin-rail > section .directory-section,
+.book-reading-pane .book-content.has-margin-rail > section .book-outline-page {
+    margin-right: calc(-1 * (var(--margin-rail-width) + var(--margin-rail-gap)));
+  }
+}
+
+/* Wide / QHD Desktop (1920px+ / 2560px -> >= 78rem inside .book-content):
+   Keep 46rem reading column dead-center with abundant natural right margin rail. */
+@container book-content (min-width: 78rem) {
+  .book-reading-pane .book-content.has-margin-rail > section,
+.book-reading-pane .book-content > section {
+    --margin-rail-width: 14rem;
+    --margin-rail-gap: 1.75rem;
+    padding-right: 0;
+  }
+  .book-reading-pane .book-content.has-margin-notes > section {
+    --margin-rail-width: 14.5rem;
+    --margin-rail-gap: 1.75rem;
+  }
+}
+
+@container book-content (min-width: 86rem) {
+  .book-reading-pane .book-content.has-margin-rail > section,
+.book-reading-pane .book-content > section {
+    --margin-rail-width: 15.5rem;
+    --margin-rail-gap: 2rem;
   }
 }
 

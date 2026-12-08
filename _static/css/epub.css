@@ -382,6 +382,62 @@ table th {
   font-size: 0.92em;
 }
 
+.justification.justification-inline {
+  float: none !important;
+  display: inline;
+  font-size: inherit;
+}
+
+.margin-locus {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.74em;
+  font-weight: 500;
+  font-style: normal;
+  opacity: 0.72;
+  margin-right: 0.45em;
+  text-decoration: none !important;
+}
+
+.margin-toggle {
+  display: none !important;
+}
+
+.margin-note-wrap > .margin-note {
+  font-size: 0.86em;
+  font-style: italic;
+  opacity: 0.82;
+  margin-left: 0.25em;
+}
+
+.margin-note-wrap > .margin-note::before {
+  content: " [Margin: ";
+  font-style: normal;
+  opacity: 0.75;
+}
+
+.margin-note-wrap > .margin-note::after {
+  content: "]";
+  font-style: normal;
+  opacity: 0.75;
+}
+
+.margin-block-anchor {
+  margin: 0.65em 0;
+}
+
+aside.margin-note-block {
+  font-size: 0.88em;
+  line-height: 1.48;
+  border-left: 2px solid rgba(128, 128, 128, 0.45);
+  padding: 0.25em 0.75em;
+  opacity: 0.86;
+}
+
+.margin-note-label {
+  font-weight: 600;
+  margin-right: 0.35em;
+}
+
 .qed {
   text-align: right;
   text-indent: 0 !important;

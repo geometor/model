@@ -58,4 +58,47 @@ nav,
   h1, h2, h3 {
     page-break-after: avoid;
   }
+  /* Clean print rendering for right-margin loci, justifications, and marginalia */
+  .margin-toggle {
+    display: none !important;
+  }
+  .margin-locus {
+    position: static !important;
+    display: inline !important;
+    font-size: 8.5pt;
+    color: #555 !important;
+    margin-right: 0.4em;
+    transform: none !important;
+  }
+  .margin-note-wrap > .margin-note {
+    position: static !important;
+    display: inline !important;
+    font-size: 9pt;
+    font-style: italic;
+    color: #444 !important;
+    border: none !important;
+    padding: 0 !important;
+    transform: none !important;
+  }
+  .margin-note-wrap > .margin-note::before {
+    content: " [Margin: ";
+    font-style: normal;
+  }
+  .margin-note-wrap > .margin-note::after {
+    content: "]";
+    font-style: normal;
+  }
+  .margin-block-anchor {
+    height: auto !important;
+    margin: 0.5em 0 !important;
+  }
+  .margin-block-anchor > .margin-note-block {
+    position: static !important;
+    width: auto !important;
+    font-size: 9pt;
+    color: #333 !important;
+    border-left: 1.5pt solid #888 !important;
+    padding: 0.2em 0.6em !important;
+    transform: none !important;
+  }
 }
