@@ -1,16 +1,17 @@
 /* elements/tables *****************************/
 table {
-	--border-color: var(--text-color);
-	max-width: 100%;
+  --border-color: var(--book-border, var(--text-color));
+  border-collapse: collapse;
+  max-width: 100%;
 }
 
 th,
 td {
-	padding: calc( var(--fitz) / 2 );
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+  vertical-align: top;
 }
 
 th {
-	font-weight: 700;
-
-	text-align: right;
+  font-weight: 600;
 }

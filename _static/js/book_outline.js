@@ -16,6 +16,40 @@
     return root + docname + '.html';
   }
 
+  function inferActiveTrack(activePage) {
+    if (!activePage) return '';
+    var slashIdx = activePage.lastIndexOf('/');
+    var base = slashIdx === -1 ? activePage : activePage.slice(slashIdx + 1);
+    var langTracks = {
+      la: true, de: true, el: true, grc: true, fr: true, it: true, da: true,
+      townsend: true, summary: true, notes: true
+    };
+    if (langTracks[base]) return base;
+    if (base.indexOf('title-') === 0) return base.slice(6);
+    return '';
+  }
+
+  function resolveOutlineTarget(node, activeTrack) {
+    if (activeTrack && node.tracks && node.tracks.length) {
+      for (var j = 0; j < node.tracks.length; j++) {
+        var tr = node.tracks[j];
+        var trDoc = tr.docname || '';
+        var sIdx = trDoc.lastIndexOf('/');
+        var trBase = sIdx === -1 ? trDoc : trDoc.slice(sIdx + 1);
+        if (tr.key === activeTrack || trBase === activeTrack || trBase === 'title-' + activeTrack) {
+          return {
+            docname: trDoc,
+            title: tr.title || node.title || trDoc
+          };
+        }
+      }
+    }
+    return {
+      docname: node.docname,
+      title: node.title || node.docname
+    };
+  }
+
   function matchesCurrent(nodeDoc, activePage) {
     if (!activePage) return false;
     if (nodeDoc === activePage) return true;
@@ -31,14 +65,16 @@
 
   function renderTreeHtml(nodes, activePage, depth) {
     if (!nodes || !nodes.length) return '';
+    var activeTrack = inferActiveTrack(activePage);
     var cls = depth === 0 ? 'book-outline-list' : 'book-outline-sublist';
     var html = '<ul class="' + cls + '" data-depth="' + depth + '">';
     for (var i = 0; i < nodes.length; i++) {
       var n = nodes[i];
+      var target = resolveOutlineTarget(n, activeTrack);
       var hasKids = n.children && n.children.length > 0;
-      var isCurrent = matchesCurrent(n.docname, activePage);
+      var isCurrent = matchesCurrent(n.docname, activePage) || target.docname === activePage;
       var liCls = 'book-outline-item ' + (hasKids ? 'has-children' : 'is-leaf') + (isCurrent ? ' is-current' : '');
-      var searchVal = ((n.title || '') + ' ' + (n.canonical_id || '') + ' ' + (n.folio || '')).toLowerCase();
+      var searchVal = ((target.title || '') + ' ' + (n.title || '') + ' ' + (n.canonical_id || '') + ' ' + (n.folio || '')).toLowerCase();
       html += '<li class="' + liCls + '" data-docname="' + escapeHtml(n.docname) + '" data-search="' + escapeHtml(searchVal) + '">';
       html += '<div class="book-outline-row">';
       if (hasKids) {
@@ -46,17 +82,7 @@
       } else {
         html += '<span class="book-outline-dot" aria-hidden="true">&middot;</span>';
       }
-      html += '<a class="book-outline-title" href="' + escapeHtml(resolveDocHref(n.docname)) + '"' + (isCurrent ? ' aria-current="page"' : '') + '>' + escapeHtml(n.title || n.docname) + '</a>';
-      if (n.tracks && n.tracks.length > 1) {
-        html += '<span class="excerpt-tracks">';
-        for (var j = 0; j < n.tracks.length; j++) {
-          if (j > 0) html += '<span class="excerpt-track-sep">&middot;</span>';
-          var tr = n.tracks[j];
-          var trActive = tr.docname === activePage ? ' is-active' : '';
-          html += '<a class="excerpt-track-link' + trActive + '" href="' + escapeHtml(resolveDocHref(tr.docname)) + '">' + escapeHtml(tr.label) + '</a>';
-        }
-        html += '</span>';
-      }
+      html += '<a class="book-outline-title" href="' + escapeHtml(resolveDocHref(target.docname)) + '"' + (isCurrent ? ' aria-current="page"' : '') + '>' + escapeHtml(target.title) + '</a>';
       html += '</div>';
       if (hasKids) {
         html += renderTreeHtml(n.children, activePage, depth + 1);

@@ -96,6 +96,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/model/_static/medallion.svg",
       "image": "https://geometor.github.io/model/_static/screenshot.png",
+      "image_thumb": "https://geometor.github.io/model/_thumbs/screenshot_thumb_63f9ec0972.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 521,
+      "image_hero": "https://geometor.github.io/model/_thumbs/screenshot_hero_e34c34247d.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 1041,
       "image_alt": "Core Principles"
     },
     "log/23.324-124954/index": {

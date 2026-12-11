@@ -65,6 +65,13 @@
     page-break-inside: avoid;
   }
 
+  .table-wrap {
+    overflow: visible !important;
+    max-width: 100% !important;
+    border: none !important;
+    background: transparent !important;
+  }
+
   h1, h2, h3 {
     page-break-after: avoid;
   }

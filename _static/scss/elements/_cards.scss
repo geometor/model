@@ -221,6 +221,16 @@ article.card {
     }
   }
 
+  figure.card-media.card-media--color-plate {
+    background: #121215;
+    border-color: rgba(232, 184, 90, 0.24);
+
+    img {
+      filter: none;
+      mix-blend-mode: normal;
+    }
+  }
+
   .card-local-note {
     margin-top: 0.6rem;
     padding: 0.5rem 0.75rem;
@@ -508,6 +518,16 @@ body.light-mode {
       mix-blend-mode: multiply;
     }
   }
+
+  article.card figure.card-media.card-media--color-plate {
+    background: #f4efe4;
+    border-color: rgba(138, 102, 42, 0.22);
+
+    img {
+      filter: none;
+      mix-blend-mode: normal;
+    }
+  }
 }
 
 /* =========================================================================
@@ -775,5 +795,39 @@ body.social-card-canvas {
     font-family: var(--geom-font-sans, "Fira Sans Condensed", sans-serif);
     font-size: 0.78rem;
     margin-left: 0.35rem;
+  }
+}
+
+.geometor-library-locator {
+  margin: 1.25rem 0;
+  padding: 1rem 1.15rem;
+  background: var(--book-surface-alt, #272629);
+  border: 1px solid var(--book-border, #3d3934);
+  border-left: 3px solid var(--book-accent, #e8b85a);
+  border-radius: 8px;
+
+  .library-locator-heading {
+    font-family: var(--geom-font-sans, "Fira Sans Condensed", sans-serif);
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--book-accent, #e8b85a);
+    margin: 0 0 0.55rem 0;
+  }
+
+  .library-series {
+    font-family: var(--geom-font-sans, "Fira Sans Condensed", sans-serif);
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--book-accent, #e8b85a);
+  }
+
+  .library-locator-item,
+  .library-locator-loci {
+    margin: 0.25rem 0;
+    line-height: 1.5;
   }
 }

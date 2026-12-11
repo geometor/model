@@ -16,10 +16,9 @@
    ------------------------------------------------------------------------- */
 :root,
 :host,
-.geometor-stage,
-.geometor-svg,
-svg.euclid-graphic,
-[data-geom-theme="dark"] {
+[data-geom-theme="dark"],
+[data-theme="dark"],
+html.dark {
   --geom-font-sans: 'Fira Sans Condensed', 'Fira Sans', system-ui, -apple-system, sans-serif;
   --geom-font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 
@@ -46,6 +45,19 @@ svg.euclid-graphic,
   --geom-hyper: #60a5fa;
   --geom-rose: #fb7185;
 
+  /* Corpus Token Aliases */
+  --geom-primary: var(--geom-fg);
+  --geom-secondary: var(--geom-muted);
+  --geom-text: var(--geom-fg);
+  --geom-label: var(--geom-fg);
+  --geom-point-fill: var(--geom-fg);
+  --geom-point: var(--geom-fg);
+  --geom-highlight: var(--geom-accent);
+  --geom-accent-fill: var(--geom-accent-bg);
+  --geom-carrier: var(--geom-muted);
+  --geom-stroke-primary: var(--geom-fg);
+  --geom-stroke-secondary: var(--geom-muted);
+
   /* Constructive Geometry Tokens (Explorer Vocabulary) */
   --geom-line: #999999;
   --geom-circle: #cc0099;
@@ -65,11 +77,16 @@ svg.euclid-graphic,
 }
 
 /* Light Theme */
+:root[data-theme="light"],
+[data-theme="light"],
+body.light-mode,
+body.light-mode .book-layout,
+body.light-mode .book-reading-pane,
+[data-theme="light"] .book-layout,
+[data-theme="light"] .book-reading-pane,
 .geometor-svg.light-theme,
 .geometor-stage.light-theme,
-[data-geom-theme="light"],
-body.light-mode,
-[data-theme="light"] {
+[data-geom-theme="light"] {
   --geom-bg: #ffffff;
   --geom-canvas-bg: #ffffff;
   --geom-fg: #18181b;
@@ -90,6 +107,18 @@ body.light-mode,
   --geom-coincide-border: rgba(8, 145, 178, 0.55);
   --geom-hyper: #2563eb;
   --geom-rose: #be123c;
+
+  --geom-primary: var(--geom-fg);
+  --geom-secondary: var(--geom-muted);
+  --geom-text: var(--geom-fg);
+  --geom-label: var(--geom-fg);
+  --geom-point-fill: var(--geom-fg);
+  --geom-point: var(--geom-fg);
+  --geom-highlight: var(--geom-accent);
+  --geom-accent-fill: var(--geom-accent-bg);
+  --geom-carrier: var(--geom-muted);
+  --geom-stroke-primary: var(--geom-fg);
+  --geom-stroke-secondary: var(--geom-muted);
 
   --geom-line: #666666;
   --geom-circle: #ff00cc;
@@ -119,10 +148,22 @@ body.light-mode,
   --geom-poly-fill: #231f1a;
   --geom-label-halo: #f8f5ee;
   --geom-accent: #b07f10;
+  --geom-accent-bg: rgba(176, 127, 16, 0.12);
   --geom-assert: #15803d;
   --geom-coincide: #0e7490;
   --geom-hyper: #1d4ed8;
   --geom-rose: #9f1239;
+  --geom-primary: var(--geom-fg);
+  --geom-secondary: var(--geom-muted);
+  --geom-text: var(--geom-fg);
+  --geom-label: var(--geom-fg);
+  --geom-point-fill: var(--geom-fg);
+  --geom-point: var(--geom-fg);
+  --geom-highlight: var(--geom-accent);
+  --geom-accent-fill: var(--geom-accent-bg);
+  --geom-carrier: var(--geom-muted);
+  --geom-stroke-primary: var(--geom-fg);
+  --geom-stroke-secondary: var(--geom-muted);
   --geom-line: #57534e;
   --geom-circle: #a21caf;
   --geom-given: #15803d;
@@ -144,8 +185,20 @@ body.light-mode,
   --geom-poly-fill: #d6cfc5;
   --geom-label-halo: #0b0e15;
   --geom-accent: #e8b85a;
+  --geom-accent-bg: rgba(232, 184, 90, 0.12);
   --geom-assert: #5ec27e;
   --geom-coincide: #38bdf8;
+  --geom-primary: var(--geom-fg);
+  --geom-secondary: var(--geom-muted);
+  --geom-text: var(--geom-fg);
+  --geom-label: var(--geom-fg);
+  --geom-point-fill: var(--geom-fg);
+  --geom-point: var(--geom-fg);
+  --geom-highlight: var(--geom-accent);
+  --geom-accent-fill: var(--geom-accent-bg);
+  --geom-carrier: var(--geom-muted);
+  --geom-stroke-primary: var(--geom-fg);
+  --geom-stroke-secondary: var(--geom-muted);
   --geom-line: #cbd5e1;
   --geom-circle: #e879f9;
   --geom-given: #5ec27e;
@@ -167,10 +220,22 @@ body.light-mode,
   --geom-poly-fill: #000000;
   --geom-label-halo: #ffffff;
   --geom-accent: #b47814;
+  --geom-accent-bg: rgba(180, 120, 40, 0.10);
   --geom-assert: #15803d;
   --geom-coincide: #0e7490;
   --geom-hyper: #1d4ed8;
   --geom-rose: #9f1239;
+  --geom-primary: var(--geom-fg);
+  --geom-secondary: var(--geom-muted);
+  --geom-text: var(--geom-fg);
+  --geom-label: var(--geom-fg);
+  --geom-point-fill: var(--geom-fg);
+  --geom-point: var(--geom-fg);
+  --geom-highlight: var(--geom-accent);
+  --geom-accent-fill: var(--geom-accent-bg);
+  --geom-carrier: var(--geom-muted);
+  --geom-stroke-primary: var(--geom-fg);
+  --geom-stroke-secondary: var(--geom-muted);
   --geom-line: #333333;
   --geom-circle: #444444;
   --geom-given: #000000;
@@ -182,19 +247,32 @@ body.light-mode,
 
 @media print {
   :root,
-  .geometor-stage,
-  .geometor-svg,
-  svg.euclid-graphic {
+  [data-geom-theme],
+  body.light-mode,
+  [data-theme="light"] {
     --geom-bg: #ffffff;
     --geom-canvas-bg: #ffffff;
     --geom-fg: #000000;
     --geom-muted: #52525b;
+    --geom-border: #a1a1aa;
     --geom-point-stroke: #ffffff;
     --geom-poly-fill: #000000;
     --geom-label-halo: #ffffff;
     --geom-accent: #b47814;
+    --geom-accent-bg: rgba(180, 120, 40, 0.10);
     --geom-assert: #15803d;
     --geom-coincide: #0e7490;
+    --geom-primary: var(--geom-fg);
+    --geom-secondary: var(--geom-muted);
+    --geom-text: var(--geom-fg);
+    --geom-label: var(--geom-fg);
+    --geom-point-fill: var(--geom-fg);
+    --geom-point: var(--geom-fg);
+    --geom-highlight: var(--geom-accent);
+    --geom-accent-fill: var(--geom-accent-bg);
+    --geom-carrier: var(--geom-muted);
+    --geom-stroke-primary: var(--geom-fg);
+    --geom-stroke-secondary: var(--geom-muted);
     --geom-line: #333333;
     --geom-circle: #444444;
   }
@@ -767,4 +845,54 @@ body.light-mode .geometor-stage-btn,
 .geometor-stage-btn.is-active {
   border-color: var(--geom-accent);
   color: var(--geom-accent);
+}
+
+/* -------------------------------------------------------------------------
+   10. Archival / Pixel-Space Geometric Primitives (`svg.euclid-graphic`)
+   Scoped to non-math coordinate SVGs so Explorer math-space styling above is untouched.
+   ------------------------------------------------------------------------- */
+svg.euclid-graphic:not([data-coord-space="math"]) {
+  color: var(--geom-fg);
+  font-family: var(--geom-font-sans, "Fira Sans Condensed", "Fira Sans", sans-serif);
+}
+
+svg.euclid-graphic:not([data-coord-space="math"]) .geom-line,
+svg.euclid-graphic:not([data-coord-space="math"]) .geom-bold,
+svg.euclid-graphic:not([data-coord-space="math"]) .geom-circle,
+svg.euclid-graphic:not([data-coord-space="math"]) .geom-curve,
+svg.euclid-graphic:not([data-coord-space="math"]) .geom-ellipse,
+svg.euclid-graphic:not([data-coord-space="math"]) .geom-arc {
+  stroke: var(--geom-fg);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+}
+
+svg.euclid-graphic:not([data-coord-space="math"]) .geom-dashed,
+svg.euclid-graphic:not([data-coord-space="math"]) .geom-aux,
+svg.euclid-graphic:not([data-coord-space="math"]) .geom-dotted,
+svg.euclid-graphic:not([data-coord-space="math"]) .geom-faint {
+  stroke: var(--geom-muted, var(--geom-fg));
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+}
+
+svg.euclid-graphic:not([data-coord-space="math"]) .geom-polygon {
+  fill: none;
+  stroke: none;
+}
+
+svg.euclid-graphic:not([data-coord-space="math"]) .wedge {
+  fill: var(--geom-accent-bg);
+  stroke: none;
+}
+
+svg.euclid-graphic:not([data-coord-space="math"]) .geom-point {
+  fill: var(--geom-point-fill, var(--geom-fg));
+  stroke: var(--geom-point-stroke);
+}
+
+svg.euclid-graphic:not([data-coord-space="math"]) .geom-label {
+  fill: var(--geom-label, var(--geom-fg));
 }
